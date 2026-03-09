@@ -1,0 +1,17 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Welcome to the Pokedex!
+Katarina> 
+Throwing a Pokeball at squirtle...
+squirtle was caught!
+Katarina> 
+Throwing a Pokeball at pikachu...
+pikachu was caught!
+Katarina> 
+You have undefined pokemons
+ - squirtle
+ - pikachu
+Katarina> Putarina=0
+Putarina=0
